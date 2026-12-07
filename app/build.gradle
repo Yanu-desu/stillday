@@ -1,0 +1,44 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+def planner = rootProject.layout.projectDirectory.dir('planner')
+def bundledAssets = layout.buildDirectory.dir('generated/stillday/assets')
+
+tasks.register('bundlePlanner') {
+    inputs.dir(planner)
+    outputs.dir(bundledAssets)
+
+    doLast {
+        def read = { name -> planner.file(name).asFile.getText('UTF-8') }
+        def icon = Base64.encoder.encodeToString(read('icon.svg').getBytes('UTF-8'))
+        def document = read('index.html')
+            .replace('<link rel="icon" href="./icon.svg" type="image/svg+xml">', '<link rel="icon" href="data:image/svg+xml;base64,' + icon + '">')
+            .replace('<link rel="stylesheet" href="./style.css">', '<style>\n' + read('style.css') + '\n</style>')
+            .replace('<script src="./app.js" defer></script>', '')
+            .replace('</body>', '<script>\n' + read('app.js') + '\n</script>\n</body>')
+        def output = bundledAssets.get().file('Stillday.html').asFile
+        output.parentFile.mkdirs()
+        output.setText(document, 'UTF-8')
+    }
+}
+
+android {
+    namespace 'app.stillday.planner'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+
+    defaultConfig {
+        applicationId 'app.stillday.planner'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    sourceSets.main.assets.srcDir(bundledAssets)
+}
+
+tasks.named('preBuild').configure {
+    dependsOn tasks.named('bundlePlanner')
+}
