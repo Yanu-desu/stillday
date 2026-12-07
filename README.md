@@ -22,6 +22,18 @@ Stillday turns a task list into an offline schedule for your Android phone. Add 
 
 Requires Android 8.0 or newer with an up-to-date Android System WebView. The app runs offline from its first launch.
 
+## Home-screen widgets
+
+Touch and hold an empty spot on your Android home screen, tap **Widgets**, and add **Stillday Schedule**. Choose a view and an accent color for each copy of the widget. Tap its settings icon to change those options later.
+
+| View | What it shows |
+| --- | --- |
+| Agenda | Today’s saved events, with an option to include completed events. A taller widget shows more of the list. |
+| Next up | Your first active or upcoming unfinished event. |
+| Progress | How many of today’s events you’ve completed. |
+
+Widget content refreshes when schedules change. Android may delay time-based updates to conserve battery. The app and widget use short transitions and respect the system’s reduced-motion setting.
+
 ## Your schedule stays on your device
 
 The APK contains the entire planner, including its interface and scheduling logic. Android stores your events in the app’s private storage. Stillday requests no Android permissions, has no account or cloud sync, and excludes schedule storage from Android backup and device transfer. Clearing the app’s data or uninstalling it removes its schedules.

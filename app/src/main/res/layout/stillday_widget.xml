@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_container"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_background" android:orientation="vertical"
+    android:paddingStart="12dp" android:paddingEnd="8dp" android:paddingBottom="8dp">
+    <include layout="@layout/widget_header" />
+    <FrameLayout android:id="@+id/widget_slot_one" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include layout="@layout/widget_readout" />
+    </FrameLayout>
+</LinearLayout>

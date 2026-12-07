@@ -1,0 +1,28 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#15141C" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/widget_config_title" android:textColor="#F6F0F8"
+            android:textStyle="bold" android:textSize="28sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="@string/widget_view_label" android:labelFor="@+id/widget_view_choice"
+            android:textStyle="bold" android:textSize="15sp" android:textColor="#DCC2F7" />
+        <Spinner android:id="@id/widget_view_choice" android:layout_width="match_parent" android:layout_height="52dp"
+            android:spinnerMode="dropdown" android:backgroundTint="#DCC2F7" android:popupBackground="#262033" />
+        <TextView android:id="@+id/widget_view_description" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/widget_agenda_hint" android:textColor="#D1C5DB" android:textSize="15sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:text="@string/widget_accent_label" android:labelFor="@+id/widget_accent_choice"
+            android:textStyle="bold" android:textSize="15sp" android:textColor="#DCC2F7" />
+        <Spinner android:id="@id/widget_accent_choice" android:layout_width="match_parent" android:layout_height="52dp"
+            android:spinnerMode="dropdown" android:backgroundTint="#DCC2F7" android:popupBackground="#262033" />
+        <CheckBox android:id="@+id/widget_include_done" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:layout_marginTop="8dp" android:buttonTint="#DCC2F7"
+            android:text="@string/widget_show_completed" android:textColor="#F6F0F8" android:textSize="15sp" />
+        <Button android:id="@+id/widget_save" android:layout_width="match_parent" android:layout_height="52dp"
+            android:layout_marginTop="22dp" android:backgroundTint="#DCC2F7" android:textColor="#251A31"
+            android:text="@string/widget_save" android:textStyle="bold" android:textAllCaps="false" />
+    </LinearLayout>
+</ScrollView>

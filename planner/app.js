@@ -309,7 +309,9 @@ document.addEventListener('click', event => {
   } else return;
   render();
   const focusKey = ['date', 'week', 'month', 'done'].find(key => key in data);
-  content.querySelector(`[data-${focusKey}="${CSS.escape(data[focusKey])}"]`)?.focus({ preventScroll: true });
+  const refreshed = content.querySelector(`[data-${focusKey}="${CSS.escape(data[focusKey])}"]`);
+  refreshed?.focus({ preventScroll: true });
+  if (focusKey === 'done' && refreshed?.getAttribute('aria-pressed') === 'true') refreshed.classList.add('completion-enter');
 });
 
 window.addEventListener('hashchange', route);

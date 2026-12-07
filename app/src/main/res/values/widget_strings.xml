@@ -1,0 +1,32 @@
+<resources>
+    <string name="widget_name">Stillday Schedule</string>
+    <string name="widget_description">Show your agenda, next event, or daily progress.</string>
+    <string name="widget_config_title">Customize widget</string>
+    <string name="widget_view_label">Widget view</string>
+    <string name="widget_accent_label">Accent color</string>
+    <string name="widget_show_completed">Show completed events in Agenda</string>
+    <string name="widget_save">Save widget</string>
+    <string name="widget_settings">Customize Stillday widget</string>
+    <string name="widget_save_failed">Could not save widget settings. Try again.</string>
+    <string name="widget_agenda">Agenda</string>
+    <string name="widget_agenda_hint">See today’s schedule. A taller widget shows more events.</string>
+    <string name="widget_next">Next up</string>
+    <string name="widget_next_hint">See the first active or upcoming event that you haven’t completed.</string>
+    <string name="widget_progress">Progress</string>
+    <string name="widget_progress_hint">Track how many of today’s events you’ve completed.</string>
+    <string name="widget_lavender">Lavender</string>
+    <string name="widget_mint">Mint</string>
+    <string name="widget_amber">Amber</string>
+    <string name="widget_empty_today">No events today</string>
+    <string name="widget_empty_pending">No unfinished events today</string>
+    <string name="widget_empty_next">No upcoming events</string>
+    <string name="widget_running">In progress until %1$s</string>
+    <string name="widget_event_row">%1$s  %2$s</string>
+    <string name="widget_event_done">✓ %1$s</string>
+    <string name="widget_event_later">%1$s · %2$s</string>
+    <string name="widget_progress_count">%1$d of %2$d completed</string>
+    <plurals name="widget_more_events">
+        <item quantity="one">+%d more event</item>
+        <item quantity="other">+%d more events</item>
+    </plurals>
+</resources>
