@@ -43,6 +43,8 @@ public final class MainActivity extends Activity {
 
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
+                // WebView requests the bundled HTML and its embedded icon as data URLs.
+                if ("data".equals(request.getUrl().getScheme())) return null;
                 return new WebResourceResponse("text/plain", "UTF-8", 404, "Not Found",
                     Collections.emptyMap(), new ByteArrayInputStream(new byte[0]));
             }
