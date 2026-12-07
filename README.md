@@ -1,19 +1,17 @@
 # Stillday
 
-An offline personal planner for Android with a soft dark interface. Make a schedule from a task list, see how your day fits together, and keep your plans on your phone.
+![Stillday cover showing the Today agenda and monthly calendar](docs/images/cover.png)
 
-**[Download the Android APK](https://github.com/Yanu-desu/stillday/releases/latest/download/Stillday.apk)** · **[Design and interface](docs/design.md)**
+Stillday turns a task list into an offline schedule for your Android phone. Add events by hand, or let the planner fit tasks around events you already have.
 
-<p>
-  <img src="docs/images/today.png" alt="Stillday Today screen with the week and a color-coded agenda" width="225">
-  <img src="docs/images/calendar.png" alt="Stillday monthly calendar and selected day’s schedule" width="225">
-</p>
+**[Download the Android APK](https://github.com/Yanu-desu/stillday/releases/latest/download/Stillday.apk)** · [Release notes and checksum](https://github.com/Yanu-desu/stillday/releases/latest) · [Design and interface](docs/design.md)
 
-## What you can do
+## App preview
 
-- Add events with a time, category, and notes. Edit them or mark them complete as the day goes on.
-- Generate a schedule from a list of tasks. Set task durations, a planning window, and the time between tasks. Stillday fits them around your existing events and lets you preview the result before saving.
-- Switch between the daily agenda, monthly calendar, and all plans.
+| Today | Calendar | Schedule preview |
+| --- | --- | --- |
+| <img src="docs/images/today.png" alt="Daily agenda with time and category on each event card" width="225"> | <img src="docs/images/calendar.png" alt="Monthly calendar with a selected date and its events" width="225"> | <img src="docs/images/schedule-preview.png" alt="Generated task times shown before saving the schedule" width="225"> |
+| Add, edit, and complete events in the day’s agenda. | Jump to a date to see its schedule. | Review the proposed times before adding new events. |
 
 ## Install
 
@@ -35,4 +33,4 @@ Run `node checks/storage.cjs` to check how the planner reads and writes on-devic
 
 - [`planner/`](planner/) contains the interface, schedule generator, and icon source.
 - [`app/`](app/) contains the Android entry point and local storage. The build bundles the planner into the APK.
-- [`docs/design.md`](docs/design.md) documents the screens, colors, and app icon.
+- [`docs/design.md`](docs/design.md) documents the planning flow, screen states, and visual system.

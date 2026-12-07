@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stillday repository cover</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 18px system-ui, sans-serif; color: #f5f0fa; background: #15141c; }
+    main { position: relative; isolation: isolate; width: 1280px; height: 640px; overflow: hidden; padding: 68px 76px; background: radial-gradient(ellipse at 84% 57%, #3a2a50, #211a2d 49%, #15141c 79%); }
+    .orbit { position: absolute; z-index: -1; inset: 46px 15px 52px 495px; border: 1px solid #87679c50; transform: rotate(-24deg); border-radius: 50%; }
+    .orbit + .orbit { inset: 19px -39px 23px 439px; border-color: #8e6eb033; }
+    .brand { position: relative; display: inline-grid; place-items: center; width: 75px; height: 75px; background: #332743; border: 1px solid #504161; border-radius: 22px; }
+    .brand img { width: 63px; height: 63px; }
+    .copy { position: relative; z-index: 2; width: 520px; }
+    h1 { font-size: 110px; letter-spacing: -.082em; line-height: .95; margin: 28px 0 19px; font-weight: 800; }
+    h1 span { color: #c9a7f3; }
+    .description { color: #e2d5ec; font-size: 32px; letter-spacing: -.025em; line-height: 1.28; max-width: 415px; margin: 0; }
+    .details { display: flex; align-items: center; flex-wrap: wrap; gap: 11px; margin-top: 35px; color: #e7d3fa; font-size: 17px; font-weight: 650; }
+    .details span { border: 1px solid #624d78; border-radius: 999px; background: #2b2238; padding: 8px 14px; }
+    .phone { position: absolute; margin: 0; width: 280px; overflow: hidden; border: 6px solid #51445f; border-radius: 32px; background: #15141c; box-shadow: 0 25px 54px #0d091bd9; }
+    .phone img { display: block; width: 100%; height: auto; }
+    .calendar { top: 96px; right: 88px; transform: rotate(7deg); }
+    .today { top: 48px; right: 318px; transform: rotate(-7deg); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="orbit" aria-hidden="true"></span><span class="orbit" aria-hidden="true"></span>
+    <div class="copy">
+      <span class="brand"><img src="../planner/icon.svg" alt=""></span>
+      <h1>stillday<span>.</span></h1>
+      <p class="description">An offline personal planner for Android.</p>
+      <p class="details"><span>Daily schedules</span><span>On-device storage</span></p>
+    </div>
+    <figure class="phone calendar"><img src="images/calendar.png" alt="The monthly calendar and selected day’s agenda"></figure>
+    <figure class="phone today"><img src="images/today.png" alt="The Today view with the Generate schedule button and upcoming events"></figure>
+  </main>
+</body>
+</html>
