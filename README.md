@@ -1,17 +1,18 @@
 # Stillday
 
-![Stillday cover showing the Today agenda and monthly calendar](docs/images/cover.png)
+![Stillday Android planner on a neon yellow and black cover, with the daily agenda and monthly calendar](docs/images/cover.png)
 
 Stillday turns a task list into an offline schedule for your Android phone. Add events by hand, or let the planner fit tasks around events you already have.
 
-**[Download the Android APK](https://github.com/Yanu-desu/stillday/releases/latest/download/Stillday.apk)** · [Release notes and checksum](https://github.com/Yanu-desu/stillday/releases/latest) · [Design and interface](docs/design.md)
+**[↓ Download for Android](https://github.com/Yanu-desu/stillday/releases/latest/download/Stillday.apk)** · [Release notes and checksum](https://github.com/Yanu-desu/stillday/releases/latest) · [Design and interface](docs/design.md)
 
 ## App preview
 
+![Stillday screen gallery showing Today, Calendar, and Schedule preview](docs/images/readme-gallery.png)
+
 | Today | Calendar | Schedule preview |
 | --- | --- | --- |
-| <img src="docs/images/today.png" alt="Daily agenda with time and category on each event card" width="225"> | <img src="docs/images/calendar.png" alt="Monthly calendar with a selected date and its events" width="225"> | <img src="docs/images/schedule-preview.png" alt="Generated task times shown before saving the schedule" width="225"> |
-| Add, edit, and complete events in the day’s agenda. | Jump to a date to see its schedule. | Review the proposed times before adding new events. |
+| Add, edit, and complete events in the day’s agenda. | Jump to a date and view its schedule. | Fit your tasks around existing events and review the proposed times before saving. |
 
 ## Install
 

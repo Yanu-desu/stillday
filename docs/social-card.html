@@ -3,38 +3,73 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Stillday repository cover</title>
+  <title>Stillday README artwork</title>
   <style>
+    :root {
+      --carbon: #0d1019;
+      --yellow: #f4fa20;
+      --pink: #ff477f;
+      --cyan: #5cf7ef;
+      --paper: #f9f9f2;
+      font: 18px system-ui, sans-serif;
+      color: var(--paper);
+    }
     * { box-sizing: border-box; }
-    body { margin: 0; font: 18px system-ui, sans-serif; color: #f5f0fa; background: #15141c; }
-    main { position: relative; isolation: isolate; width: 1280px; height: 640px; overflow: hidden; padding: 68px 76px; background: radial-gradient(ellipse at 84% 57%, #3a2a50, #211a2d 49%, #15141c 79%); }
-    .orbit { position: absolute; z-index: -1; inset: 46px 15px 52px 495px; border: 1px solid #87679c50; transform: rotate(-24deg); border-radius: 50%; }
-    .orbit + .orbit { inset: 19px -39px 23px 439px; border-color: #8e6eb033; }
-    .brand { position: relative; display: inline-grid; place-items: center; width: 75px; height: 75px; background: #332743; border: 1px solid #504161; border-radius: 22px; }
-    .brand img { width: 63px; height: 63px; }
-    .copy { position: relative; z-index: 2; width: 520px; }
-    h1 { font-size: 110px; letter-spacing: -.082em; line-height: .95; margin: 28px 0 19px; font-weight: 800; }
-    h1 span { color: #c9a7f3; }
-    .description { color: #e2d5ec; font-size: 32px; letter-spacing: -.025em; line-height: 1.28; max-width: 415px; margin: 0; }
-    .details { display: flex; align-items: center; flex-wrap: wrap; gap: 11px; margin-top: 35px; color: #e7d3fa; font-size: 17px; font-weight: 650; }
-    .details span { border: 1px solid #624d78; border-radius: 999px; background: #2b2238; padding: 8px 14px; }
-    .phone { position: absolute; margin: 0; width: 280px; overflow: hidden; border: 6px solid #51445f; border-radius: 32px; background: #15141c; box-shadow: 0 25px 54px #0d091bd9; }
-    .phone img { display: block; width: 100%; height: auto; }
-    .calendar { top: 96px; right: 88px; transform: rotate(7deg); }
-    .today { top: 48px; right: 318px; transform: rotate(-7deg); }
+    body { margin: 0; background: var(--carbon); }
+    .canvas { position: relative; isolation: isolate; width: 1280px; overflow: hidden; }
+    .cover { height: 640px; background: radial-gradient(ellipse at 83% 66%, #392441, transparent 52%), var(--carbon); }
+    .cover::before { content: ''; position: absolute; inset: 0; z-index: -2; background: repeating-linear-gradient(0deg, transparent 0 39px, #58717b48 39px 40px), repeating-linear-gradient(90deg, transparent 0 39px, #58717b48 39px 40px); mask-image: linear-gradient(105deg, transparent 38%, black 90%); }
+    .shard { position: absolute; inset: 0; z-index: -1; background: var(--yellow); clip-path: polygon(0 0, 61% 0, 57% 18%, 55% 18%, 50% 43%, 52% 43%, 44% 82%, 46% 82%, 42% 100%, 0 100%); }
+    .registration { position: absolute; right: 24px; top: 28px; height: 18px; width: 118px; background: repeating-linear-gradient(-50deg, var(--cyan) 0 8px, transparent 8px 17px); }
+    .copy { position: relative; padding: 65px 0 0 63px; width: 610px; color: var(--carbon); }
+    .product { display: flex; gap: 13px; align-items: center; font: 700 19px/1.1 Consolas, monospace; letter-spacing: .13em; text-transform: uppercase; }
+    .product img { width: 47px; height: 47px; border-radius: 12px; }
+    h1 { font: 950 108px/.86 'Arial Black', system-ui, sans-serif; position: relative; margin: 49px 0 22px -5px; letter-spacing: -.08em; text-transform: uppercase; }
+    h1::after { content: 'STILLDAY'; position: absolute; inset: 0; color: var(--pink); transform: translate(7px, 0); clip-path: inset(63% 0 31% 0); pointer-events: none; }
+    .description { font-weight: 770; font-size: 37px; line-height: 1.07; letter-spacing: -.045em; margin: 0; }
+    .details { display: flex; width: max-content; gap: 0; align-items: center; margin: 33px 0 0; border: 2px solid var(--carbon); font: 700 17px/1.2 Consolas, monospace; }
+    .details span { padding: 8px 13px; }
+    .details span:first-child { background: var(--carbon); color: var(--yellow); }
+    .routing { width: 347px; margin-top: 40px; display: grid; grid-template-columns: 101px 1fr; align-items: center; column-gap: 12px; }
+    .routing::before { content: ''; height: 17px; background: repeating-linear-gradient(-50deg, var(--carbon) 0 8px, transparent 8px 16px); }
+    .routing::after { content: ''; height: 2px; background: var(--carbon); }
+    .screen { position: absolute; margin: 0; background: var(--carbon); padding: 5px; overflow: hidden; clip-path: polygon(20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%, 0 20px); }
+    .screen img { display: block; width: 100%; height: auto; }
+    .today { width: 275px; top: 50px; right: 298px; transform: rotate(-7deg); background: var(--cyan); }
+    .calendar { width: 228px; top: 118px; right: 60px; transform: rotate(7deg); background: var(--pink); }
+    .gallery { height: 762px; padding: 48px 72px; border-top: 6px solid var(--yellow); background: repeating-linear-gradient(0deg, transparent 0 31px, #738f9a19 31px 32px), var(--carbon); }
+    main:has(.gallery:target) .cover { display: none; }
+    .gallery::after { content: ''; position: absolute; inset: auto 72px 27px; border-bottom: 1px solid #2d535a; }
+    .screens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 42px; }
+    .screens figure { --edge: var(--cyan); display: grid; justify-items: stretch; margin: 0; min-width: 0; }
+    .screens figure:nth-child(2) { --edge: var(--pink); }
+    .screens figure:nth-child(3) { --edge: var(--yellow); }
+    .screens figcaption { padding: 0 0 11px; border-bottom: 2px solid var(--edge); color: var(--edge); font: 700 24px/1.2 Consolas, monospace; letter-spacing: .045em; text-transform: uppercase; }
+    .viewport { margin: 16px auto 0; width: 275px; padding: 3px; background: var(--edge); clip-path: polygon(17px 0, 100% 0, 100% calc(100% - 17px), calc(100% - 17px) 100%, 0 100%, 0 17px); }
+    .viewport img { display: block; width: 100%; height: auto; }
   </style>
 </head>
 <body>
   <main>
-    <span class="orbit" aria-hidden="true"></span><span class="orbit" aria-hidden="true"></span>
-    <div class="copy">
-      <span class="brand"><img src="../planner/icon.svg" alt=""></span>
-      <h1>stillday<span>.</span></h1>
-      <p class="description">An offline personal planner for Android.</p>
-      <p class="details"><span>Daily schedules</span><span>On-device storage</span></p>
-    </div>
-    <figure class="phone calendar"><img src="images/calendar.png" alt="The monthly calendar and selected day’s agenda"></figure>
-    <figure class="phone today"><img src="images/today.png" alt="The Today view with the Generate schedule button and upcoming events"></figure>
+    <section class="canvas cover" aria-label="Stillday cover">
+      <span class="shard" aria-hidden="true"></span><span class="registration" aria-hidden="true"></span>
+      <div class="copy">
+        <div class="product"><img src="../planner/icon.svg" alt=""> Android planner</div>
+        <h1>Stillday</h1>
+        <p class="description">Turn tasks into a schedule.<br>Run it offline.</p>
+        <p class="details"><span>Android 8+</span><span>Private on-device storage</span></p>
+        <div class="routing" aria-hidden="true"></div>
+      </div>
+      <figure class="screen calendar"><img src="images/calendar.png" alt="The monthly calendar and selected day’s agenda"></figure>
+      <figure class="screen today"><img src="images/today.png" alt="The Today view with the Generate schedule button and upcoming events"></figure>
+    </section>
+    <section class="canvas gallery" id="gallery" aria-label="Stillday screen gallery">
+      <div class="screens">
+        <figure><figcaption>Today</figcaption><div class="viewport"><img src="images/today.png" alt="Daily agenda with time and category on each event card"></div></figure>
+        <figure><figcaption>Calendar</figcaption><div class="viewport"><img src="images/calendar.png" alt="Monthly calendar with a selected date and its events"></div></figure>
+        <figure><figcaption>Schedule preview</figcaption><div class="viewport"><img src="images/schedule-preview.png" alt="Generated task times shown before saving the schedule"></div></figure>
+      </div>
+    </section>
   </main>
 </body>
 </html>

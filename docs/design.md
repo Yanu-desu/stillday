@@ -1,7 +1,5 @@
 # Stillday design
 
-![Stillday cover with two phone screens](images/cover.png)
-
 Stillday opens directly into today’s agenda. The date, upcoming events, and the button for generating a schedule are visible before scrolling on typical phone screens.
 
 ## Planning flow
@@ -46,4 +44,4 @@ System fonts follow the device’s interface. Category names appear alongside co
 
 ## Design files
 
-The [cover layout](social-card.html) uses the phone screenshots and the same colors as the app. Render it at 1280 × 640 when updating the cover image. The interface is defined in the [stylesheet](../planner/style.css) and [markup](../planner/index.html). The [icon source](../planner/icon.svg) provides the crescent and star artwork.
+The [README artwork source](social-card.html) frames the app screenshots in a separate neon palette. The cover renders at 1280 × 640 and the gallery at 1280 × 762. The app interface is defined in the [stylesheet](../planner/style.css) and [markup](../planner/index.html). The [icon source](../planner/icon.svg) provides the crescent and star artwork.
